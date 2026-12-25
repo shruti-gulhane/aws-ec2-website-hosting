@@ -19,4 +19,4 @@ In this project, I launched a Windows Server EC2 instance on Amazon Web Services
 ## 🎯 Key Learnings
 - Understanding cloud virtual machines, key-pair authentication, and security group firewall rules.
 - Setting up and managing a web server environment on Windows Server.
--
+
